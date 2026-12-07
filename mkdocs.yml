@@ -1,0 +1,23 @@
+site_name: EndField Wiki
+site_description: EndField 产品使用说明与架构文档
+site_url: https://endfield-r.github.io/wiki/
+repo_url: https://github.com/EndField-R/wiki
+repo_name: EndField-R/wiki
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.indexes
+nav:
+  - 首页: index.md
+  - OMV:
+      - omv/index.md
+      - 使用说明: omv/user-guide.md
+      - 架构介绍:
+          - omv/architecture/index.md
+          - 从 Agent 配置到任务启动: omv/architecture/task-start.md
+          - Blackboard: omv/architecture/blackboard.md
+          - Planner-Worker: omv/architecture/planner-worker.md
+          - IOA: omv/architecture/ioa.md
+          - 执行环境与构建产物: omv/architecture/build.md
+          - 任务结束与结果回传: omv/architecture/results.md
